@@ -79,15 +79,37 @@ export const WORK_SECTIONS = [
       {
         slug: 'hayz',
         name: 'Hayz',
-        meta: 'Kotlin · FastAPI · Gemini',
-        tags: ['Voice Assistant', 'Android'],
+        meta: 'Kotlin · SwiftUI · FastAPI · Gemini',
+        tags: ['Voice Assistant', 'Android', 'iPhone', 'Free'],
         link: 'https://github.com/shayanyousepzai/Hayz',
+        links: [
+          { label: 'Download now', url: 'https://hayzai.pages.dev/#download', primary: true },
+          { label: 'Live site', url: 'https://hayzai.pages.dev' },
+          { label: 'GitHub', url: 'https://github.com/shayanyousepzai/Hayz' },
+        ],
         shortDesc:
-          'A voice-first Android AI assistant with a translucent glass UI, local privacy guardrails, and Gemini tool execution.',
+          'A free voice assistant for Android and iPhone. Say \u201cHey Z\u201d and Hayz sets the alarm, reads a photo, or gets the message ready, and your phone always asks before anything happens.',
+        featuresTitle: 'Top features',
+        features: [
+          'Hands-free \u201cHey Z\u201d wake phrase, detected on the phone itself.',
+          'Ask out loud, decide with a tap: alarms, timers, reminders, notes, calendar events and directions.',
+          'Ask about a photo: point the camera at a label, sign or bill and ask what it says.',
+          'Messages ready to send: Hayz drafts the SMS or WhatsApp text, you read it and tap Send.',
+          'Speaks your language: English, Hindi, Urdu, Hinglish and Arabic, slang included.',
+          'Works offline first: a built-in command list on the phone handles common requests before anything is sent.',
+          'Private by design: notes, reminders, chats and memories are saved only on the phone.',
+          'Sign in with Google or email; free, with 50 AI messages per person per day.',
+        ],
         details: [
-          'FastAPI backend with device pairing, rate limiting, and structured tool validation.',
-          'Native Kotlin Android app featuring speech-to-text, spoken confirmations, and phone actions.',
-          'Local privacy filters and a custom cat mascot identity.',
+          'Native Kotlin Android app and SwiftUI iPhone app, with a FastAPI backend and a Cloudflare Worker online server.',
+          'Gemini tool execution with structured tool validation, device pairing and rate limiting.',
+          'Firebase Authentication for accounts; the app and server never see a password.',
+          'A Cloudflare Pages download page with an Android APK and an iPhone install file, rebuilt from GitHub on every change.',
+        ],
+        screenshots: [
+          { src: './images/projects/hayz-1.jpg', alt: 'Hayz download page: Say Hey Z, Hayz is listening' },
+          { src: './images/projects/hayz-2.jpg', alt: 'Hayz suggesting a reminder with a Set reminder button' },
+          { src: './images/projects/hayz-3.jpg', alt: 'Hayz languages, hands-free mode and install steps' },
         ],
       },
       {
@@ -103,6 +125,10 @@ export const WORK_SECTIONS = [
           'Strict code guardrails verify every batch number, expiry bucket, and supplier return.',
           'Includes automated evaluation benchmarks and zero external Python dependencies.',
         ],
+        screenshots: [
+          { src: './images/projects/stockguard-1.jpg', alt: 'Stock Guard results report' },
+          { src: './images/projects/stockguard-2.jpg', alt: 'Stock Guard reorder list in dark mode' },
+        ],
       },
     ],
     footer: 'Python · Kotlin · FastAPI · Gemini · Ollama',
@@ -113,18 +139,6 @@ export const WORK_SECTIONS = [
     title: 'Designer Websites',
     tagline: 'Minimalism · Motion · Brand',
     items: [
-      {
-        slug: 'hisham-physio',
-        name: 'Hisham Physio Services',
-        meta: 'Web Design · Frontend',
-        tags: ['Client Work'],
-        link: 'https://github.com/shayanyousepzai/hishamphysioservices',
-        shortDesc:
-          'A clean, trustworthy digital presence and booking-ready website crafted for a physiotherapy clinic.',
-        details: [
-          'Focused on calm visual hierarchy, clear service discovery, and mobile-first responsiveness.',
-        ],
-      },
       {
         slug: 'dribbble-craft',
         name: 'Dribbble Explorations',
@@ -164,3 +178,15 @@ export const WORK_SECTIONS = [
     footer: 'Three.js · React Three Fiber · GLSL · Leva',
   },
 ];
+
+export const SKILL_GROUPS = [
+  { title: 'Applied AI', items: ['Local LLMs (Ollama)', 'Gemini API', 'Agents & tool use', 'Deterministic guardrails', 'Evaluation benchmarks'] },
+  { title: 'Engineering', items: ['Python', 'FastAPI', 'Kotlin / Android', 'SQLite', 'JavaScript'] },
+  { title: 'Web & Design', items: ['React', 'Framer Motion', 'Figma', 'Typography', 'Motion design'] },
+  { title: '3D & Creative Code', items: ['Three.js', 'React Three Fiber', 'GLSL shaders', 'Postprocessing'] },
+];
+
+export const CONTACT_COPY = {
+  title: "Let's build something",
+  body: 'Open to collaborations, freelance designer-website work, and applied AI projects. The fastest way to reach me is email.',
+};
