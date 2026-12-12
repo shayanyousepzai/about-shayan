@@ -37,7 +37,26 @@ export function ProjectModal({ item, onClose }) {
           </div>
         )}
 
+        {item.screenshots && item.screenshots.length > 0 && (
+          <div className="wk-shots" tabIndex={0} aria-label={`${item.name} screenshots`}>
+            {item.screenshots.map((sh) => (
+              <img key={sh.src} src={sh.src} alt={sh.alt} loading="lazy" />
+            ))}
+          </div>
+        )}
+
         <p className="wk-detail-desc">{item.shortDesc}</p>
+
+        {item.features && (
+          <>
+            <h4 className="wk-detail-h">{item.featuresTitle || 'Features'}</h4>
+            <ul className="wk-detail-list">
+              {item.features.map((f, i) => (
+                <li key={i}>{f}</li>
+              ))}
+            </ul>
+          </>
+        )}
 
         {item.details && (
           <ul className="wk-detail-list">
@@ -47,15 +66,20 @@ export function ProjectModal({ item, onClose }) {
           </ul>
         )}
 
-        {item.link && (
-          <a
-            className="wk-detail-link"
-            href={item.link}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            View Project ↗
-          </a>
+        {(item.links || (item.link ? [{ label: 'View Project', url: item.link, primary: true }] : [])).length > 0 && (
+          <div className="wk-detail-links">
+            {(item.links || [{ label: 'View Project', url: item.link, primary: true }]).map((l, i) => (
+              <a
+                key={l.url}
+                className={`wk-detail-link${l.primary || (!item.links && i === 0) ? '' : ' secondary'}`}
+                href={l.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                {l.label} ↗
+              </a>
+            ))}
+          </div>
         )}
       </motion.article>
     </motion.div>

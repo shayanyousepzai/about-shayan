@@ -7,6 +7,8 @@ import { LoadingScreen } from './components/LoadingScreen';
 import { Hero } from './components/Hero';
 import { Timeline } from './components/Timeline';
 import { WorksGallery } from './components/WorksGallery';
+import { Skills } from './components/Skills';
+import { Contact } from './components/Contact';
 
 export default function App() {
   const [levaEnabled] = useState(() => {
@@ -88,6 +90,8 @@ export default function App() {
         <Hero cueOpacity={cueOpacity} />
         <Timeline />
         <WorksGallery innerRef={worksRef} />
+        <Skills />
+        <Contact />
       </main>
 
       <div style={{ position: 'fixed', top: 12, left: 12, width: 300, zIndex: 30 }}>

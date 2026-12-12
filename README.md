@@ -2,7 +2,7 @@
 
 A personal portfolio website for Shayan, built with React, Vite, Three.js, and Framer Motion.
 
-Live site: https://about-shayan.shayanyousufzaiwork.workers.dev
+Live site: https://aboutshayan.pages.dev
 
 ## Run locally
 
