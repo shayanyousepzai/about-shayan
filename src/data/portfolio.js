@@ -155,42 +155,8 @@ export const WORK_SECTIONS = [
     footer: 'React · TypeScript · Framer Motion · Figma',
   },
   {
-    id: 'software',
-    no: '03',
-    title: 'Software & Systems',
-    tagline: 'C++ · Qt · Desktop Apps',
-    items: [
-      {
-        slug: 'restaurant-pos',
-        name: 'Restaurant Management System',
-        meta: 'C++11 · Qt Widgets',
-        tags: ['Desktop App', 'University Project'],
-        link: 'https://github.com/shayanyousepzai/Restaurant-management-system',
-        links: [{ label: 'GitHub', url: 'https://github.com/shayanyousepzai/Restaurant-management-system' }],
-        shortDesc:
-          'A restaurant point-of-sale desktop app with menu selection, cart management, 5% GST and a receipt dialog, built for an Object Oriented Programming with C++ course.',
-        featuresTitle: 'Top features',
-        features: [
-          'Five-item menu with one-click add to cart and + / \u2212 quantity controls.',
-          'Automatic subtotal, 5% GST (rounded to the nearest rupee) and grand total.',
-          'Receipt confirmation: Complete Order clears the cart, Cancel keeps it.',
-          'Validation for empty carts and removable cart rows.',
-        ],
-        details: [
-          'Built with C++11 and Qt 5.15.2 (MinGW) for Windows 10/11.',
-        ],
-        screenshots: [
-          { src: './images/projects/restaurant-1.jpg', alt: 'Restaurant app main window' },
-          { src: './images/projects/restaurant-2.jpg', alt: 'Sample cart with two burgers and one pizza' },
-          { src: './images/projects/restaurant-3.jpg', alt: 'Receipt dialog' },
-        ],
-      },
-    ],
-    footer: 'C++ · Qt · OOP',
-  },
-  {
     id: 'interactive',
-    no: '04',
+    no: '03',
     title: '3D & Creative Code',
     tagline: 'Three.js · GLSL · Shaders',
     items: [
